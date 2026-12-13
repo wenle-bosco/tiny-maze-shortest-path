@@ -10,4 +10,4 @@ while t:
  while f and e not in f:
   for x in f:g[x]='#'
   f={x+d for x in f for d in(-1,1,-w,w)if g[x+d]>'#'};d+=1
- print(d*(e in f)or-1,file=o)
+  print(d*(e in f)or-1,file=o)
